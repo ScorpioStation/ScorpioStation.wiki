@@ -45,7 +45,7 @@ actual development.
   comment on why you've made changes will help us review the PR faster and understand your
   decision making process.
 
- * Any pull request that include changes players can perceive must have a changelog, this is to allow us to know when a PR is deployed 
+ * Any pull request that include changes players can perceive must have a changelog, exceptions are refactors that have no gameplay changes and backend changes. This is to allow us to know when a PR is deployed 
  on the live server. Inline changelogs are supported through the format described 
  [here](https://github.com/ParadiseSS13/Paradise/pull/3291#issuecomment-172950466)
  and should be used rather than manually edited .yml file changelogs.
