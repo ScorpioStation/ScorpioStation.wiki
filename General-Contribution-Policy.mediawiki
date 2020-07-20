@@ -1,0 +1,67 @@
+[[Contributor Policy]] sets forth the expectations and values for contributors to Scorpio Station.
+
+This policy is made public so that contributors are aware of the standards we have for contributors.
+
+We are ''always'' open to feedback on this and every other policy of Scorpio Station.
+
+These rules apply to all kinds of contribution: code, mapping, spriting, writing, etc.
+
+== Rule 1: Don't be a dick ==
+This is [https://knowyourmeme.com/memes/wheatons-law Wheaton's Law]: Don't be a dick. (Especially on [https://www.dontbeadickday.com/ July 29th].)
+
+'''Definition:''' Toxic behavior is defined as behavior that drives people away and makes them much less likely to contribute in the future.
+
+If you want to contribute to Scorpio Station, you must do so in a collaborative and constructive way. Toxic behavior in the contribution process is not allowed. We have a [https://en.wikipedia.org/wiki/The_No_Asshole_Rule No Asshole Rule]; good contributions do not excuse bad behavior.
+
+== Rule 2: Your contribution must hold up to peer review ==
+'''Definition:''' [https://www.merriam-webster.com/dictionary/prima%20donna Prima Donna]: a vain or undisciplined person who finds it difficult to work under direction or as part of a team
+
+Your peers are the people who work on similar contributions. They are invited to review your work and should give honest and constructive feedback. Reviewers are not allowed to be toxic, but you must be ready to accept constructive feedback, even if it is critical of the work you've produced.
+
+You aren't required to integrate every single change suggested or cater to every opinion offered. However, you cannot be a Prima Donna who refuses to accept any feedback whatsoever.
+
+== Rule 3: Your contribution must hold up to community review ==
+You've put 160 hours into something, a whole month of full-time work. You made the changes your peers suggested during review. The heads of staff gave it a thumbs up. Your contribution got merged into the main codebase and deployed to the game server.
+
+'''And the community absolutely hates it.''' Ouch.
+
+This is going to be painful. The contribution will need to be pulled out and sent back to the drawing board.
+
+Reworking the contribution may be difficult. Some members of the community who express their dislike will not even be able to explain their reasons for disliking it. Keep calm, and keep working on your contribution. Seek more peer guidance. Seek more community feedback during your re-design process. Or, learn from the feedback and work on a different contribution.
+
+The community is the final litmus test for keeping contributions.
+
+== Rule 4: Expect to get edited ==
+Many contributions are modifications to existing work. Some day in the future, your contribution will be the existing work that gets changed by another contribution. This is ''OK''. This is the circle of life.
+
+Don't expect that your contribution will be forever enshrined exactly as you've made it. Everything can be improved and things change over time. Embrace that and keep contributing.
+
+== Rule 5: License your contributions appropriately ==
+Our game server is licensed under various open source licenses. Your contributions are expected to be licensed to the community under similar and compatible licensing.
+
+'''Be sure that you want to contribute what you are contributing; once you license it to the community, the contribution cannot be closed or revoked!'''
+
+== Rule 6: Contribute responsibly ==
+Contributing involves access to resources. Access to these resources is a privilege granted on the assumption that you will not abuse your access. Avoiding abuse generally boils down to talking to your peers about your changes before making them.
+
+Example: You may have permission to merge Pull Requests (PRs) to the codebase on GitHub.
+* Writing controversial code and immediately merging it to the codebase without any discussion or feedback is not good.
+* Reverting the changes of others without consensus to do so is not good.
+
+Example: You may have permission to edit pages on the wiki.
+* You're playing a round and deciding that you want to do something normally not allowed. You modify the [[Standard Operating Procedure]] page for the department you're playing, then say 'This is SOP.' as justification for your in-game actions. This is deceptive, manipulative, and an abuse of your wiki access.
+
+This list is not exhaustive. Those who intend to make good faith contributions don't need any more examples. Those who intend to abuse access won't be deterred by more examples.
+
+'''If you abuse the access that enables you to contribute, your access may be permanently revoked.'''
+
+== Rule 7: Some things are off the table ==
+As with our role-playing policy, we want to support diverse contributions as broadly as we can.
+
+We do want contributors to think things through and design their contributions with due diligence. However, this is also balanced by the fact that the game is a very complex environment with emergent behaviors. Nobody can foresee all possible outcomes; we don't really know how well it works or not until we give it a try.
+
+Some contributions are just off the table, and will NOT be considered for Scorpio Station:
+* Erotic Role-Play - There are minors on the server, so erotic contributions cannot be accepted at any time.
+* Respectful and inclusive environment - Example: A contribution that includes an ancient KKK flyer with a racial slur on it. Something like this goes against the core values of the server and staff, and cannot be accepted at any time.
+
+This list is not exhaustive. If you feel your contribution might be "too edgy" for the server, please ask the staff before spending a lot of time working on it.
