@@ -7,7 +7,7 @@ the [Pull request](#pull-requests) section, and if you are making an issue repor
 refer to the [Issue Report](#issues) section, as well as the
 [Issue Report Template](ISSUE_TEMPLATE.md).
 
-# For Players looking to contribute:
+# For Players looking to contribute
 
 ## Commenting
 If you comment on an active pull request, or issue report, make sure your comment is
@@ -25,6 +25,8 @@ should be in.
 #### Guidelines:
  * Issue reports should be as detailed as possible, and if applicable, should include
  instructions on how to reproduce the bug.
+
+# For Coders looking to contribute
 
 ## Pull requests
 Players are welcome to participate in the development of this fork and submit their own
