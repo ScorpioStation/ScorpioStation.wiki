@@ -7,7 +7,7 @@ the [Pull request](#pull-requests) section, and if you are making an issue repor
 refer to the [Issue Report](#issues) section, as well as the
 [Issue Report Template](ISSUE_TEMPLATE.md).
 
-# For Players:
+# For Players looking to contribute:
 
 ## Commenting
 If you comment on an active pull request, or issue report, make sure your comment is
