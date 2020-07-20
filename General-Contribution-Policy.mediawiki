@@ -1,4 +1,4 @@
-[[Contributor Policy]] sets forth the expectations and values for contributors to Scorpio Station.
+This document sets forth the expectations and values for contributors to Scorpio Station.
 
 This policy is made public so that contributors are aware of the standards we have for contributors.
 
