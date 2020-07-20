@@ -1,4 +1,4 @@
-# CONTRIBUTING
+
 
 ## Introduction
 This is the contribution guide for Paradise Station. These guidelines apply to
@@ -6,6 +6,8 @@ both new issues and new pull requests. If you are making a pull request, please 
 the [Pull request](#pull-requests) section, and if you are making an issue report, please
 refer to the [Issue Report](#issues) section, as well as the
 [Issue Report Template](ISSUE_TEMPLATE.md).
+
+# For Players:
 
 ## Commenting
 If you comment on an active pull request, or issue report, make sure your comment is
