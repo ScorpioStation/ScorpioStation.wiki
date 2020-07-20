@@ -49,7 +49,7 @@ Example: You may have permission to merge Pull Requests (PRs) to the codebase on
 * Reverting the changes of others without consensus to do so is not good.
 
 Example: You may have permission to edit pages on the wiki.
-* You're playing a round and deciding that you want to do something normally not allowed. You modify the [[Standard Operating Procedure]] page for the department you're playing, then say 'This is SOP.' as justification for your in-game actions. This is deceptive, manipulative, and an abuse of your wiki access.
+* You're playing a round and deciding that you want to do something normally not allowed. You modify the [https://scorpiostation.com/wiki/index.php/Standard_Operating_Procedure Standard Operating Procedure] page for the department you're playing, then say 'This is SOP.' as justification for your in-game actions. This is deceptive, manipulative, and an abuse of your wiki access.
 
 This list is not exhaustive. Those who intend to make good faith contributions don't need any more examples. Those who intend to abuse access won't be deterred by more examples.
 
